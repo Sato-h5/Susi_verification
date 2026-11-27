@@ -23,6 +23,7 @@ public class Sushi : MonoBehaviour
     public int Remaining => budget - Spent;
     public bool CanAfford(Neta neta) => Remaining >= neta.Price;
 
+    public void SetBudget(int value) { budget = Mathf.Max(0, value); }
     float FloorY => transform.parent.position.y;     // 床の高さ（エリアの原点）
 
     void Awake()
