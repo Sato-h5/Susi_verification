@@ -3517,6 +3517,64 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f2450728b1cbd484b9bc0b9293d040a5, type: 3}
+--- !u!1 &1088950231
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1088950233}
+  - component: {fileID: 1088950232}
+  m_Layer: 0
+  m_Name: MakeRandomizer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1088950232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1088950231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92cb0dd1a0f56f34396a530a939e2e53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MakeRandomizer
+  areas:
+  - {fileID: 1429544899}
+  - {fileID: 1150291512}
+  sushis:
+  - {fileID: 0}
+  - {fileID: 0}
+  randomLineup: 1
+  lineupCount: 8
+  alwaysShow: []
+  randomBudget: 1
+  minBudget: 1000
+  maxBudget: 1400
+  budgetStep: 100
+  seed: 0
+--- !u!4 &1088950233
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1088950231}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1090270225 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1109962267421097710, guid: 44990c86e1888104babc6d3097e53f29, type: 3}
@@ -7242,3 +7300,4 @@ SceneRoots:
   - {fileID: 1154511807}
   - {fileID: 478455864}
   - {fileID: 1049807594}
+  - {fileID: 1088950233}
