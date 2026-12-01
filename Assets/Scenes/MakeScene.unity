@@ -3550,14 +3550,14 @@ MonoBehaviour:
   - {fileID: 1429544899}
   - {fileID: 1150291512}
   sushis:
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 1090270226}
+  - {fileID: 1542902252}
   randomLineup: 1
   lineupCount: 8
   alwaysShow: []
   randomBudget: 1
   minBudget: 1000
-  maxBudget: 1400
+  maxBudget: 1500
   budgetStep: 100
   seed: 0
 --- !u!4 &1088950233
