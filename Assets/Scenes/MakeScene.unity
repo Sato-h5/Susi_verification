@@ -3553,7 +3553,7 @@ MonoBehaviour:
   - {fileID: 1090270226}
   - {fileID: 1542902252}
   randomLineup: 1
-  lineupCount: 8
+  lineupCount: 10
   alwaysShow: []
   randomBudget: 1
   minBudget: 1000
